@@ -6,6 +6,8 @@
 
 Je conçois des applications web utiles au quotidien : caisse et gestion des ventes, invitations digitales, outils de gestion.
 
+**[🌐 Voir mon portfolio](https://portofolio-sarah-olive.vercel.app/)**
+
 </div>
 
 ---
@@ -53,7 +55,7 @@ Invitations en ligne pour mariages, anniversaires, baptêmes et réussites : cat
 ## 📫 Me contacter
 
 - 💼 LinkedIn : *à compléter*
-- 🌐 Portfolio : *à compléter*
+- 🌐 Portfolio : [portofolio-sarah-olive.vercel.app](https://portofolio-sarah-olive.vercel.app/)
 
 <div align="center">
 
