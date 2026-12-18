@@ -19,6 +19,11 @@ Application de caisse complète : point de vente, gestion des produits, du stock
 
 **[▶ Voir la démo en ligne](https://mi-varotra.onrender.com)** (bouton « Accès Démo » sur la page de connexion)
 
+### 💌 [Blessed Invite](https://github.com/SarahAmygdala/blessed-invite) : invitations digitales
+Invitations en ligne pour mariages, anniversaires, baptêmes et réussites : catalogue de modèles, réponse (RSVP) personnelle pour chaque invité, billet QR code pour l'entrée le jour J, formulaire de commande et espace admin.
+
+`Next.js 15` `React 19` `TypeScript` `Supabase`
+
 ---
 
 ## 🛠️ Technologies
